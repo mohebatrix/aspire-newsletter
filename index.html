@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aspire Wellness Center | Newsletter Issue 01</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'aspire-green': '#3b5b37',
+                        'aspire-green-dark': '#2c4529',
+                        'aspire-beige': '#ebdcd1',
+                        'aspire-dark': '#2d2d2d',
+                        'aspire-bg': '#f5f3f0', // Slightly darker beige for the outer background
+                    },
+                    fontFamily: {
+                        'serif': ['"Playfair Display"', 'serif'],
+                        'body': ['"Lora"', 'serif'],
+                        'script': ['"Great Vibes"', 'cursive'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Lora', serif;
+            color: #2d2d2d;
+            background-color: #f5f3f0;
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Playfair Display', serif;
+        }
+        .quote-mark {
+            font-family: 'Playfair Display', serif;
+            font-size: 4rem;
+            line-height: 0;
+            color: #ebdcd1;
+            vertical-align: bottom;
+        }
+    </style>
+</head>
+<body class="antialiased py-8 px-4 md:px-0">
+
+    <!-- "View in Browser" text (simulating a real newsletter) -->
+    <div class="max-w-3xl mx-auto text-center mb-4">
+        <a href="#" class="text-xs text-gray-500 hover:text-aspire-green underline tracking-widest uppercase">View this email in your browser</a>
+    </div>
+
+    <!-- Main Newsletter Container -->
+    <main class="max-w-3xl mx-auto bg-white shadow-2xl overflow-hidden">
+        
+        <!-- Header -->
+        <header class="bg-aspire-green text-white text-center py-12 px-8 relative">
+            <div class="absolute top-4 right-6 text-xs tracking-widest text-aspire-beige/80 uppercase font-sans">
+                Issue No. 01
+            </div>
+            <div class="absolute top-4 left-6 text-xs tracking-widest text-aspire-beige/80 uppercase font-sans">
+                April 2026
+            </div>
+            
+            <div class="mt-4 flex flex-col items-center leading-none">
+                <span class="font-script text-6xl transform -rotate-2 -ml-6">Aspire</span>
+                <span class="text-[0.7rem] tracking-[0.3em] uppercase mt-2 text-white">Wellness Center</span>
+            </div>
+            
+            <h1 class="mt-10 text-3xl md:text-4xl font-serif leading-tight">
+                Building a space where<br>you don't have to mask.
+            </h1>
+        </header>
+
+        <!-- Welcome Image -->
+        <div class="w-full h-64 md:h-96">
+            <img src="https://images.unsplash.com/photo-1573497620053-ea5300f94f21?auto=format&fit=crop&q=80&w=1200" alt="Therapists smiling in a group" class="w-full h-full object-cover">
+        </div>
+
+        <!-- Opening Letter -->
+        <section class="py-12 px-8 md:px-16 text-center border-b border-gray-100">
+            <h2 class="text-2xl font-serif text-aspire-green mb-6">Hello, Community</h2>
+            <div class="text-lg text-gray-700 leading-relaxed space-y-6 text-left">
+                <p>
+                    If you are receiving this, it means you've shown interest in a new kind of mental health support. As we finalize the paint colors, assemble our sensory-friendly furniture, and prepare to open our physical doors, we wanted to reach out.
+                </p>
+                <p>
+                    Traditional therapy often focuses on bringing neurodivergent individuals "in line" with typical standards. <strong>We completely reject that model.</strong>
+                </p>
+                <p>
+                    Over the next few weeks, we are launching our virtual ecosystem to support you before the clinic officially opens. We want to keep you engaged, provide actionable resources, and invite you to be part of our founding community. 
+                </p>
+                <p class="italic text-center text-gray-500 mt-8">
+                    We can't wait to welcome you in exactly as you are.
+                </p>
+            </div>
+            <div class="mt-8 text-center">
+                <span class="font-script text-3xl text-aspire-green">The Aspire Team</span>
+            </div>
+        </section>
+
+        <!-- Industry News & Affirming Tips -->
+        <section class="py-12 px-8 md:px-16 bg-[#faf9f6]">
+            <h2 class="text-3xl text-center font-serif text-aspire-dark mb-10">Insights & Resources</h2>
+            
+            <div class="space-y-12">
+                <!-- Tip 1 -->
+                <article class="flex flex-col md:flex-row gap-6 items-center">
+                    <div class="w-full md:w-1/3">
+                        <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&q=80&w=600" alt="Person stretching in a calm room" class="w-full h-48 md:h-full object-cover rounded shadow-sm">
+                    </div>
+                    <div class="w-full md:w-2/3">
+                        <span class="text-xs font-bold uppercase tracking-widest text-aspire-green mb-2 block font-sans">Latest on the Blog</span>
+                        <h3 class="text-xl font-serif mb-2 text-aspire-dark">Recognizing Neurodivergent Burnout</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-4">
+                            Unlike typical occupational burnout, autistic or ADHD burnout often stems from years of masking and sensory overload. Learn the early signs—such as a sudden loss of executive function skills—and why resting harder isn't always the solution.
+                        </p>
+                        <a href="#" class="text-aspire-green text-sm font-semibold hover:underline inline-flex items-center">
+                            Read the full guide <span class="ml-1">&rarr;</span>
+                        </a>
+                    </div>
+                </article>
+
+                <hr class="border-gray-200">
+
+                <!-- Tip 2 -->
+                <article class="flex flex-col md:flex-row-reverse gap-6 items-center">
+                    <div class="w-full md:w-1/3">
+                        <img src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&q=80&w=600" alt="Notebook on a desk" class="w-full h-48 md:h-full object-cover rounded shadow-sm">
+                    </div>
+                    <div class="w-full md:w-2/3">
+                        <span class="text-xs font-bold uppercase tracking-widest text-aspire-green mb-2 block font-sans">Practical Tip</span>
+                        <h3 class="text-xl font-serif mb-2 text-aspire-dark">Sensory Mapping Your Workspace</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-4">
+                            Is your environment draining your battery before your day even starts? We've developed a simple exercise to map the sensory inputs in your home or office. By identifying "leaks," you can implement small accommodations that yield massive energy savings.
+                        </p>
+                        <a href="#" class="text-aspire-green text-sm font-semibold hover:underline inline-flex items-center">
+                            Download the worksheet <span class="ml-1">&rarr;</span>
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Upcoming Pre-Launch Events -->
+        <section class="py-12 px-8 md:px-16 border-t border-b border-gray-100 bg-white">
+            <h2 class="text-3xl text-center font-serif text-aspire-dark mb-4">Pre-Launch Schedule</h2>
+            <p class="text-center text-gray-500 mb-10 text-sm max-w-md mx-auto">Get to know our clinicians and our approach before our grand opening. All virtual events are camera-optional.</p>
+            
+            <div class="space-y-4">
+                <!-- Event 1 -->
+                <div class="p-5 border border-aspire-beige hover:bg-aspire-bg transition rounded-sm flex flex-col md:flex-row justify-between items-start md:items-center group cursor-pointer">
+                    <div>
+                        <span class="text-xs font-bold tracking-widest text-gray-400 uppercase font-sans">Virtual • Zoom</span>
+                        <h4 class="text-lg font-serif text-aspire-dark mt-1 group-hover:text-aspire-green transition">Meet the Therapists: Q&A</h4>
+                        <p class="text-sm text-gray-500 mt-1">Submit your questions anonymously or ask live.</p>
+                    </div>
+                    <div class="mt-4 md:mt-0 text-left md:text-right">
+                        <div class="text-aspire-green font-bold text-lg font-sans">May 15</div>
+                        <div class="text-gray-500 text-xs">6:30 PM EST</div>
+                    </div>
+                </div>
+
+                <!-- Event 2 -->
+                <div class="p-5 border border-aspire-beige hover:bg-aspire-bg transition rounded-sm flex flex-col md:flex-row justify-between items-start md:items-center group cursor-pointer">
+                    <div>
+                        <span class="text-xs font-bold tracking-widest text-gray-400 uppercase font-sans">Virtual • Workshop</span>
+                        <h4 class="text-lg font-serif text-aspire-dark mt-1 group-hover:text-aspire-green transition">Unpacking Late Diagnosis</h4>
+                        <p class="text-sm text-gray-500 mt-1">A free psychoeducation hour on grieving and celebrating.</p>
+                    </div>
+                    <div class="mt-4 md:mt-0 text-left md:text-right">
+                        <div class="text-aspire-green font-bold text-lg font-sans">May 22</div>
+                        <div class="text-gray-500 text-xs">7:00 PM EST</div>
+                    </div>
+                </div>
+
+                <!-- Event 3 -->
+                <div class="p-5 border border-aspire-beige hover:bg-aspire-bg transition rounded-sm flex flex-col md:flex-row justify-between items-start md:items-center group cursor-pointer bg-aspire-beige/20">
+                    <div>
+                        <span class="text-xs font-bold tracking-widest text-aspire-green uppercase font-sans">In-Person • Clinic</span>
+                        <h4 class="text-lg font-serif text-aspire-dark mt-1 group-hover:text-aspire-green transition">Sensory-Friendly Open House</h4>
+                        <p class="text-sm text-gray-500 mt-1">Tour our low-demand clinic space before we open.</p>
+                    </div>
+                    <div class="mt-4 md:mt-0 text-left md:text-right">
+                        <div class="text-aspire-green font-bold text-lg font-sans">June 1</div>
+                        <div class="text-gray-500 text-xs">10:00 AM - 2:00 PM</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-8 text-center">
+                <a href="#" class="inline-block border border-aspire-green text-aspire-green px-8 py-2 text-sm uppercase tracking-widest hover:bg-aspire-green hover:text-white transition font-sans">RSVP to an Event</a>
+            </div>
+        </section>
+
+        <!-- Voucher / Gift -->
+        <section class="py-16 px-8 md:px-16 bg-aspire-green text-white text-center relative overflow-hidden">
+            <!-- Background texture/pattern simulation -->
+            <div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(#ebdcd1 1px, transparent 1px); background-size: 20px 20px;"></div>
+            
+            <div class="relative z-10 border-2 border-dashed border-aspire-beige/50 p-8 md:p-12 max-w-xl mx-auto bg-aspire-green-dark/30">
+                <div class="text-aspire-beige mb-4">
+                    <svg class="w-8 h-8 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 8v13m0-13V6a2 2 0 112 2h-2zm0 0V5.5A2.5 2.5 0 109.5 8H12zm-7 4h14M5 12a2 2 0 110-4h14a2 2 0 110 4M5 12v7a2 2 0 002 2h10a2 2 0 002-2v-7"></path></svg>
+                </div>
+                <h3 class="text-2xl md:text-3xl font-serif mb-2">A Gift For Our Founders</h3>
+                <p class="text-sm text-aspire-beige/90 mb-6 font-sans tracking-wide">AS A THANK YOU FOR BEING HERE EARLY</p>
+                
+                <p class="text-base leading-relaxed mb-8">
+                    Save this email. When our booking portal goes live, use the code below to receive a <strong>Complimentary Sensory & Strengths Assessment</strong> (a $150 value) as part of your first intake session.
+                </p>
+                
+                <div class="bg-white text-aspire-green font-mono text-2xl md:text-3xl py-3 px-6 inline-block font-bold tracking-widest shadow-lg">
+                    ASPIRE-FOUNDER
+                </div>
+                
+                <p class="text-xs text-white/50 mt-6 italic">Valid for your first appointment. Expires August 1, 2026.</p>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="bg-aspire-dark text-white/70 py-12 px-8 text-center text-sm font-sans">
+            <div class="flex flex-col items-center leading-none mb-6 text-white opacity-50">
+                <span class="font-script text-3xl transform -rotate-2 -ml-3">Aspire</span>
+                <span class="text-[0.5rem] tracking-[0.2em] uppercase mt-1">Wellness Center</span>
+            </div>
+            
+            <p class="mb-4">
+                You are receiving this email because you opted in at our website.
+            </p>
+            <p class="mb-8">
+                4043 Main St, Springfield, ON <br>
+                (+1) 541-321-8029
+            </p>
+            
+            <div class="space-x-4 mb-8">
+                <a href="#" class="hover:text-white transition">Update Preferences</a>
+                <span>|</span>
+                <a href="#" class="hover:text-white transition">Unsubscribe</a>
+            </div>
+
+            <!-- Social Links -->
+            <div class="flex justify-center space-x-6 text-white/50">
+                <a href="#" class="hover:text-white transition">
+                    <span class="sr-only">Instagram</span>
+                    <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path fill-rule="evenodd" d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.067.06 1.407.06 4.123v.08c0 2.643-.012 2.987-.06 4.043-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.067.048-1.407.06-4.123.06h-.08c-2.643 0-2.987-.012-4.043-.06-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.047-1.024-.06-1.379-.06-3.808v-.63c0-2.43.013-2.784.06-3.808.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772A4.902 4.902 0 015.45 2.525c.636-.247 1.363-.416 2.427-.465C8.901 2.013 9.256 2 11.685 2h.63zm-.081 1.802h-.468c-2.456 0-2.784.011-3.807.058-.975.045-1.504.207-1.857.344-.467.182-.8.398-1.15.748-.35.35-.566.683-.748 1.15-.137.353-.3.882-.344 1.857-.047 1.023-.058 1.351-.058 3.807v.468c0 2.456.011 2.784.058 3.807.045.975.207 1.504.344 1.857.182.466.399.8.748 1.15.35.35.683.566 1.15.748.353.137.882.3 1.857.344 1.054.048 1.37.058 4.041.058h.08c2.597 0 2.917-.01 3.96-.058.976-.045 1.505-.207 1.858-.344.466-.182.8-.398 1.15-.748.35-.35.566-.683.748-1.15.137-.353.3-.882.344-1.857.048-1.055.058-1.37.058-4.041v-.08c0-2.597-.01-2.917-.058-3.96-.045-.976-.207-1.505-.344-1.858a3.097 3.097 0 00-.748-1.15 3.098 3.098 0 00-1.15-.748c-.353-.137-.882-.3-1.857-.344-1.023-.047-1.351-.058-3.807-.058zM12 6.865a5.135 5.135 0 110 10.27 5.135 5.135 0 010-10.27zm0 1.802a3.333 3.333 0 100 6.666 3.333 3.333 0 000-6.666zm5.338-3.205a1.2 1.2 0 110 2.4 1.2 1.2 0 010-2.4z" clip-rule="evenodd" />
+                    </svg>
+                </a>
+                <a href="#" class="hover:text-white transition">
+                    <span class="sr-only">Facebook</span>
+                    <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path fill-rule="evenodd" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" clip-rule="evenodd" />
+                    </svg>
+                </a>
+            </div>
+        </footer>
+    </main>
+
+</body>
+</html>
